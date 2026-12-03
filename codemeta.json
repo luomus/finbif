@@ -227,7 +227,7 @@
   "applicationCategory": "Biodiversity",
   "isPartOf": "https://species.fi",
   "keywords": ["api", "biodiversity", "biodiversity-informatics", "biodiversity-information", "finbif", "finbif-access", "occurrences", "r-package", "r-programming", "rstats", "species", "specimens", "taxon", "taxonomy", "web-services"],
-  "fileSize": "34044.621KB",
+  "fileSize": "34044.643KB",
   "citation": [
     {
       "@type": "SoftwareSourceCode",

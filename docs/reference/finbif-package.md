@@ -97,8 +97,8 @@ Authors:
 
 Other contributors:
 
-- Finnish Museum of Natural History - Luomus
-  ([ROR](https://ror.org/03tcx6c30)) \[copyright holder\]
+- Finnish Museum of Natural History - Luomus (ROR: 03tcx6c30,
+  `https://ror.org/03tcx6c30`) \[copyright holder\]
 
-- Finnish Biodiversity Information Facility
-  ([ROR](https://ror.org/01c0yey93)) \[copyright holder\]
+- Finnish Biodiversity Information Facility (ROR: 01c0yey93,
+  `https://ror.org/01c0yey93`) \[copyright holder\]
